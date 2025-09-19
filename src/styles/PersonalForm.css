@@ -1,0 +1,22 @@
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label{
+    font-weight: 600;
+}
+
+input{
+    border-style: none;
+    height: 2rem;
+    border-radius: 10px;
+    padding: 0px 10px;
+}
+
+.inputContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}

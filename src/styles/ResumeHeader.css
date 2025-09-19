@@ -1,0 +1,16 @@
+.resumeHeaderContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    margin: 0;
+}
+
+.personalInfos{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}

@@ -1,4 +1,6 @@
 import { useState } from "react"
+import { CiEdit } from "react-icons/ci";
+import { IoIosClose } from "react-icons/io";
 import PersonalForm from "./PersonalForm"
 import Resume from "./Resume"
 import '../styles/App.css'
@@ -16,7 +18,6 @@ function App(){
     })
   }
 
-    //UNDERSTAND THE WAY THIS SPREAD 
     function onSubmitPersonalInfo(e){
         e.preventDefault()
         setPersonalInfo(tempPersonalInfo)
@@ -40,11 +41,13 @@ function App(){
     return (
         <div className="mainContainer">
             <div className="formContainer">
-                <div className="formHeader">
-                    <h2>Personal Details</h2>
-                    <button onClick={() => EditInfo('personal')}>Edit</button>
+                <div className="personalInfoContainer">
+                    <div className="formHeader">
+                        <h2>Personal Details</h2>
+                        {editInfo == 0 ? <IoIosClose  onClick={() => EditInfo('personal')} className="closeIcon"/> : <CiEdit onClick={() => EditInfo('personal')} className="editIcon"/>}
+                    </div>
+                    {editInfo == 0 && <PersonalForm onChange={onChange} onSubmit={onSubmitPersonalInfo} personalInfo={tempPersonalInfo}></PersonalForm>}
                 </div>
-                {editInfo == 0 && <PersonalForm onChange={onChange} onSubmit={onSubmitPersonalInfo} personalInfo={tempPersonalInfo}></PersonalForm>}
             </div>
             <div className="resumeContainer">
                 <Resume personalInfo={personalInfo}></Resume>

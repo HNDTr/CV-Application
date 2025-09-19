@@ -1,6 +1,7 @@
 import { MdOutlineEmail } from "react-icons/md";
 import { FaPhone } from "react-icons/fa";
 import { CiLocationOn } from "react-icons/ci";
+import '../styles/ResumeHeader.css'
 
 function ResumeHeader({personalInfo}){
     return (
@@ -8,7 +9,7 @@ function ResumeHeader({personalInfo}){
             <div>
                 {personalInfo.name && (<h1>{personalInfo.name}</h1>)}
             </div>
-            <div>
+            <div className="personalInfos">
                 {personalInfo.email && (<div><MdOutlineEmail />{personalInfo.email}</div>)}
                 {personalInfo.phone && (<div><FaPhone />{personalInfo.phone}</div>)}
                {personalInfo.address && (<div><CiLocationOn />{personalInfo.address}</div>)}
