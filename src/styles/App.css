@@ -1,0 +1,14 @@
+.mainContainer{
+    display: flex;
+}
+
+.resumeContainer{
+    height: 100vh;
+    width: 50vw;
+    background-color: white;
+}
+
+.formContainer{
+    height: 100vh;
+    width: 50vw;
+}
