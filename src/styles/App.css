@@ -13,6 +13,9 @@
 }
 
 .formContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
     height: 100vh;
     width: 50vw;
     padding: 20px;
@@ -24,7 +27,7 @@
     align-items: center;
 }
 
-.personalInfoContainer{
+.sectionContainer{
     background-color: grey;
     border-radius: 20px;
     padding: 10px;

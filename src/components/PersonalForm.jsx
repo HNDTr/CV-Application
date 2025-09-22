@@ -18,7 +18,7 @@ function PersonalForm({onChange, onSubmit, personalInfo}){
 
                 <div className='inputContainer'>
                     <label htmlFor="phone">Phone number</label>
-                    <input type="number" id='phone' onChange={(e) => onChange(e, 'phone')} value={personalInfo.phone}/> 
+                    <input type="text" id='phone' onChange={(e) => onChange(e, 'phone')} value={personalInfo.phone}/> 
                 </div>
                 <div className='inputContainer'>
                     <label htmlFor="address">Address</label>
