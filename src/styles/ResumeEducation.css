@@ -1,3 +1,26 @@
 .text{
     color: black;
+    margin: 0;
 }
+.sectionTitleContainer{
+    border-bottom-style: solid;
+}
+.educationTitle{
+    margin: 0;
+}
+
+.schoolInfoContainer{
+    display: flex;
+    justify-content: space-between;
+}
+
+.schoolDatesContainer, .schoolNameContainer{
+    display: flex;
+    gap: 10px;
+}
+
+.schoolDatesContainer .text, .schoolNameContainer .text:nth-of-type(2){
+    font-weight: normal;
+}
+
+

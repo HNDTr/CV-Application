@@ -34,8 +34,6 @@ function App(){
         setEditInfo(-1)
     }
 
-
-
     function onSubmitPersonalInfo(e){
         e.preventDefault()
         setPersonalInfo(tempPersonalInfo)
@@ -52,22 +50,19 @@ function App(){
         const sectionIndex = sectionMap[section]
 
         setEditInfo(prev => {
-
             if(prev === sectionIndex){
                 return -1
             } else {
-                // opening edit mode → reset temp state
-                if (section === "personal") {
-                    setTempPersonalInfo(personalInfo);
+                    // opening edit mode → reset temp state
+                    if (section === "personal") {
+                        setTempPersonalInfo(personalInfo);
+                    }
+                    if (section === "education") {
+                        setTempEducationInfo(educationInfo);
+                    }
+                    return sectionIndex
                 }
-                if (section === "education") {
-                    setTempEducationInfo(educationInfo);
-                }
-                return sectionIndex
-            }
-
-            }
-           
+            }   
         )
     }
 

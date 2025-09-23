@@ -1,14 +1,18 @@
 *{
     box-sizing: border-box;
+    
 }
 
 .mainContainer{
-    display: flex;
+    /* display: flex; */
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    height: 100vh;
 }
 
 .resumeContainer{
-    height: 100vh;
-    width: 50vw;
+    height: 100%;
+    width: 100%;
     background-color: white;
 }
 
@@ -16,8 +20,8 @@
     display: flex;
     flex-direction: column;
     gap: 30px;
-    height: 100vh;
-    width: 50vw;
+    height: 100%;
+    /* width: 50vw; */
     padding: 20px;
 }
 
