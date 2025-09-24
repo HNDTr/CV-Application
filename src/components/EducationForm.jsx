@@ -12,8 +12,8 @@ function EducationForm({onChange, onSubmit, educationInfo}){
                 </div>
 
                 <div className='inputContainer'>
-                    <label htmlFor="email">Degree</label>
-                    <input type="text" id='text' onChange={(e) => onChange(e, 'degree')} value={educationInfo.degree}/> 
+                    <label htmlFor="degree">Degree</label>
+                    <input type="text" id='degree' onChange={(e) => onChange(e, 'degree')} value={educationInfo.degree}/> 
                 </div>
 
                 <div className='inputContainer'>
