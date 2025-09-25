@@ -1,7 +1,3 @@
-// import {useState} from 'react'
-import '../styles/PersonalForm.css'
-
-
 function EducationForm({onChange, onSubmit, educationInfo}){
     return (
         <div className='container'>
@@ -16,7 +12,7 @@ function EducationForm({onChange, onSubmit, educationInfo}){
                     <input type="text" id='degree' onChange={(e) => onChange(e, 'degree')} value={educationInfo.degree}/> 
                 </div>
 
-                <div className='inputContainer'>
+                <div className='inputDateContainer'>
                     <div>
                         <label htmlFor="start">Start Date</label>
                         <input type="date" id='start' onChange={(e) => onChange(e, 'start')} value={educationInfo.start}/> 
