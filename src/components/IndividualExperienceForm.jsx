@@ -6,7 +6,7 @@ function IndividualExperienceForm({onSubmit, onChange, experienceDetails}){
 
 
     return (
-        <div>
+        <div className='experienceFormContainer'>
             <form onSubmit={onSubmit}>
                 <div className='inputContainer'>
                     <label htmlFor="company">Company Name</label>
@@ -18,7 +18,7 @@ function IndividualExperienceForm({onSubmit, onChange, experienceDetails}){
                     <input type="text" id='text' onChange={(e) => onChange(e, id, 'position')} value={experienceDetails.position}/> 
                 </div>
 
-                <div className='inputContainer'>
+                <div className='inputDateContainer'>
                     <div>
                         <label htmlFor="start">Start Date</label>
                         <input type="text" id='start' onChange={(e) => onChange(e, id, 'start')} value={experienceDetails.start}/> 
