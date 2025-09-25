@@ -1,4 +1,4 @@
-
+import '../styles/ResumeExperience.css'
 
 function ResumeExperience({experienceInfo}){
     return (
@@ -10,7 +10,7 @@ function ResumeExperience({experienceInfo}){
                 {
                    return experience.hide === false && 
                     (<div className='experienceInfoContainer'>
-                        <div>
+                        <div className="experienceTitleContainer">
                             <div className='companyNameContainer'>
                                 <h4 className='text'>{experience.company}</h4>
                                 {experience.position && <h4 className='text'>- {experience.position}</h4>}
@@ -22,7 +22,7 @@ function ResumeExperience({experienceInfo}){
                             </div>
                         </div>
                         <div>
-                            <p>{experience.description}</p>
+                            <p className='text-block'>{experience.description}</p>
                         </div>
                     </div>
                     )

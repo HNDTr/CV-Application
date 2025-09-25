@@ -1,0 +1,14 @@
+.experienceTitleContainer, .companyNameContainer, .experienceDatesContainer{
+    display: flex;
+}
+.companyNameContainer, .experienceDatesContainer{
+    gap: 5px;
+}
+
+.experienceTitleContainer{
+    justify-content: space-between;
+}
+
+.text-block {
+  white-space: pre-line; /* respects \n as line breaks */
+}

@@ -1,3 +1,5 @@
+import '../styles/IndividualExpForm.css'
+
 function IndividualExperienceForm({onSubmit, onChange, experienceDetails}){
 
     const id = experienceDetails.id;
@@ -32,7 +34,7 @@ function IndividualExperienceForm({onSubmit, onChange, experienceDetails}){
                 </div>
                 <div className='inputContainer'>
                     <label htmlFor="description">Description</label>
-                    <textarea name="description" id="description" onChange={(e) => onChange(e, id, 'description')} value={experienceDetails.description}></textarea>
+                    <textarea name="description" id="description" onChange={(e) => onChange(e, id, 'description')} value={experienceDetails.description} rows={5}></textarea>
                 </div>
 
                 <div>

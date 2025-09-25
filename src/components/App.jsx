@@ -12,7 +12,7 @@ function App(){
     const [tempPersonalInfo, setTempPersonalInfo] = useState(personalInfo)
     const [educationInfo, setEducationInfo] = useState({school:'Example University', degree:'Bachelor of Arts in Computer Science', start: '2001-01-01', end:'2010-01-01', location:'Somewhere, ABC'})
     const [tempEducationInfo, setTempEducationInfo] = useState(educationInfo)
-    const [experienceInfo, setExperienceInfo] = useState([{id: 0, hide: false, company: 'Orange Corp', position:'Software Engineer', start:'08/2020', end:'present', location:'New York', description:'Designed and prototyped user interface patterns for various clients in various industries, ranging from self-service apps within the telecommunications-sector to mobile games for IOS and Android'}])
+    const [experienceInfo, setExperienceInfo] = useState([{id: 0, hide: false, company: 'Orange Corp', position:'Software Engineer', start:'08/2020', end:'present', location:'New York, NY', description:'Designed and prototyped user interface patterns for various clients in various industries, ranging from self-service apps within the telecommunications-sector to mobile games for IOS and Android'}, {id: 1, hide: false, company: 'Banana Corp', position:'Software Engineer', start:'08/2016', end:'08/2020', location:'San Francisco, CA', description:'Designed and prototyped user interface patterns for various clients in various industries, ranging from self-service apps within the telecommunications-sector to mobile games for IOS and Android'}])
     const [tempExperienceInfo, setTempExperienceInfo] = useState(experienceInfo)
     const [editExpInfo, setEditExpInfo] = useState(-1);   
     const [editInfo, setEditInfo] = useState(-1)
@@ -86,6 +86,7 @@ function App(){
     function onSubmitExperienceInfo(e){
         e.preventDefault()
         setExperienceInfo(tempExperienceInfo)
+        setEditExpInfo(-1);
     }
 
     function EditInfo(section){
@@ -109,7 +110,8 @@ function App(){
                         setTempEducationInfo(educationInfo);
                     }
                     if (section === "experience"){
-                        setTempExperienceInfo(experienceInfo)
+                        setTempExperienceInfo(experienceInfo);
+                        setEditExpInfo(-1);
                     }
                     return sectionIndex
                 }
